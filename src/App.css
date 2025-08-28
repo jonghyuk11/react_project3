@@ -1,0 +1,27 @@
+.box {
+    /* width: 200px; */
+}
+
+.result {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    width: 80%;
+    z-index: 1;
+}
+
+.win {
+    border: 2px solid red !important;
+}
+
+.tie {
+    border: 2px solid black !important;
+}
+
+.windiv {
+    background-color: red !important;
+}
+
+.tiediv {
+    background-color: black !important;
+}
